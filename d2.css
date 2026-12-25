@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4eadc;
+  color: #493326;
+  font-family: Georgia, "Noto Serif Tamil", serif;
+  line-height: 1.9;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.home {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 22px;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  background: #f8f0e5;
+  padding: 55px 25px;
+  border: 1px solid #d9c5ac;
+  border-radius: 5px;
+}
+
+.small-text,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #92745d;
+}
+
+.welcome-card h1 {
+  font-size: 32px;
+  margin-top: 20px;
+}
+
+.welcome-card h2 {
+  font-size: 22px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.language-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+button {
+  border: none;
+  background: #674936;
+  color: #fff7ed;
+  padding: 11px 25px;
+  border-radius: 3px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:active {
+  opacity: 0.8;
+}
+
+#portfolio {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 25px;
+  border-bottom: 1px solid #d8c5ad;
+}
+
+.topbar h2 {
+  font-size: 23px;
+}
+
+.topbar p {
+  font-size: 13px;
+  color: #92745d;
+}
+
+.back-button {
+  font-size: 22px;
+  padding: 4px 14px;
+}
+
+.section {
+  padding: 35px 0;
+}
+
+.intro {
+  text-align: center;
+  padding-top: 55px;
+  padding-bottom: 45px;
+}
+
+.intro h1 {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+.intro > p {
+  margin-bottom: 8px;
+}
+
+.profile {
+  margin-top: 30px;
+  padding: 18px;
+  background: #eee0ce;
+  border: 1px solid #dfcbb4;
+  font-size: 14px;
+}
+
+.section-heading {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.section-heading h2 {
+  font-size: 21px;
+  font-weight: normal;
+  margin-top: 12px;
+}
+
+.section > h2 {
+  font-size: 23px;
+  font-weight: normal;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.writing-card {
+  background: #f8f0e5;
+  border: 1px solid #dfcbb4;
+  padding: 25px;
+  margin: 18px 0;
+  border-radius: 4px;
+}
+
+.writing-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+  font-weight: normal;
+  color: #654632;
+}
+
+.writing-card p {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.quote-card {
+  text-align: center;
+  font-style: italic;
+}
+
+.section-description {
+  text-align: center;
+  font-size: 13px;
+  color: #92745d;
+  margin-top: -12px;
+}
+
+.song-number {
+  font-size: 11px !important;
+  letter-spacing: 2px;
+  color: #a17f60;
+  margin-bottom: 5px;
+}
+
+.portion {
+  font-size: 12px !important;
+  color: #92745d;
+  margin-bottom: 18px;
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid #d8c5ad;
+  padding: 25px 10px;
+  margin-top: 25px;
+  font-size: 13px;
+  color: #92745d;
+}
+
+@media (max-width: 500px) {
+  .welcome-card h1 {
+    font-size: 27px;
+  }
+
+  #portfolio {
+    padding: 15px;
+  }
+
+  .writing-card {
+    padding: 20px;
+  }
+
+  .intro h1 {
+    font-size: 22px;
+  }
+
+  .section {
+    padding: 25px 0;
+  }
+}
+.contact {
+  text-align: center;
+  background: #eee0ce;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 12px;
+}
+
+.contact h2 {
+  color: #674936;
+}
+
+.contact a {
+  color: #674936;
+  text-decoration: none;
+  font-weight: bold;
+}
+.thank-you {
+  text-align: center;
+  padding: 20px;
+  color: #674936;
+  font-style: italic;
+  font-size: 14px;
+}
